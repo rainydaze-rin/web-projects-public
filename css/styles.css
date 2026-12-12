@@ -1,0 +1,53 @@
+body {
+    background-color: #F7CFD8;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-family: "Sniglet";
+    color: #8E7DBE;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.sub-container {
+    background-color: #F4F8D3;
+    padding: 10px;
+}
+
+.heading {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+.sub-heading {
+    font-size: 1.2rem;
+    font-weight: 450;
+}
+
+.text {
+    font-size: 1rem;
+    font-weight: 400;
+    margin: 0;
+}
+
+ul {
+    padding-left: 10px;
+}
+
+li {
+    list-style: none;
+}
+
+/* 
+Color palette: https://colorhunt.co/palette/f7cfd8f4f8d3a6d6d68e7dbe
+#F7CFD8: Main background color
+#F4F8D3: Box background color
+#A6D6D6: 
+#8E7DBE: Text color
+*/
