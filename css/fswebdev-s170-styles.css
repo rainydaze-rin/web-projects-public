@@ -1,0 +1,44 @@
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+}
+
+.dice {
+  text-align: center;
+  display: inline-block;
+  margin: 25px;
+}
+
+body {
+  background-color: lightblue;
+  color: darkslateblue;
+}
+
+h1 {
+  margin: 30px;
+  font-family: "Times New Roman";
+  text-shadow: 5px 0 black;
+  font-size: 8rem;
+}
+
+p {
+  font-size: 2rem;
+  font-family: "Arial";
+}
+
+.pfp {
+  width: 200px;
+  height: 200px;
+}
+
+img {
+  width: 200px;
+  height: 200px;
+}
+
+footer {
+  margin-top: 5%;
+  text-align: center;
+  font-family: "Arial";
+}
